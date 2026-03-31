@@ -1,0 +1,64 @@
+/* Navbar Container */
+.navbar {
+  background: linear-gradient(90deg, #1e3c72, #2a5298);
+  padding: 15px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Container alignment */
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.navbar-brand {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff !important;
+  letter-spacing: 1px;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+/* Buttons */
+.navbar button {
+  border: none;
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Sign In Button */
+.navbar .btn-light {
+  background-color: #ffffff;
+  color: #1e3c72;
+  margin-right: 20px;
+ 
+ 
+}
+
+.navbar .btn-light:hover {
+  background-color: #f1f1f1;
+  transform: translateY(-2px);
+}
+
+/* Sign Up Button */
+.navbar .btn-warning {
+  background-color: #ffb703;
+  color: #ffffff;
+  margin-right: 20px;
+
+}
+
+.navbar .btn-warning:hover {
+  background-color: #fb8500;
+  transform: translateY(-2px);
+} 
+
+
+
